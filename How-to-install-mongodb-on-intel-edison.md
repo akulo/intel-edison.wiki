@@ -18,3 +18,6 @@ Create directories for data and logs
 > mkdir data
 
 > mkdir logs
+
+Run mongodb
+> /home/root/mongodb-linux-i686-3.0.6/bin/mongod --dbpath /home/root/mongodb-linux-i686-3.0.6/data --fork --logpath /home/root/mongodb-linux-i686-3.0.6/logs/mongodb.log
